@@ -1,0 +1,9 @@
+Django==1.11.29
+djangorestframework==3.9.4
+mercurial==5.3.1
+mininet @ file:///home/sckimosu/mininet
+pexpect==4.9.0
+ptyprocess==0.7.0
+pyflakes==2.1.1
+pytz==2026.1.post1
+scapy==2.5.0
